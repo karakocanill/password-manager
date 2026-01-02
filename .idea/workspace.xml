@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="42fbd30d-3036-44b5-bcc7-3ad05d0084fd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/PasswordManager.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="42fbd30d-3036-44b5-bcc7-3ad05d0084fd" name="Changes" comment="feat: initial release of terminal-based password manager&#10;&#10;AES encryption using cryptography (Fernet)&#10;&#10;Master password protection with SHA-256 hashing&#10;&#10;Local JSON storage for credentials&#10;&#10;Basic CLI menu for adding and retrieving passwords">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,6 +23,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "karakocanill"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/karakocanill/password-manager.git",
+    "accountId": "ede2bbed-8d0c-424e-a973-0be5b0c9342b"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 4
 }]]></component>
@@ -58,6 +68,19 @@
       <option name="presentableId" value="Default" />
       <updated>1767311879231</updated>
     </task>
+    <task id="LOCAL-00001" summary="feat: initial release of terminal-based password manager&#10;&#10;AES encryption using cryptography (Fernet)&#10;&#10;Master password protection with SHA-256 hashing&#10;&#10;Local JSON storage for credentials&#10;&#10;Basic CLI menu for adding and retrieving passwords">
+      <option name="closed" value="true" />
+      <created>1767312472089</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1767312472089</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: initial release of terminal-based password manager&#10;&#10;AES encryption using cryptography (Fernet)&#10;&#10;Master password protection with SHA-256 hashing&#10;&#10;Local JSON storage for credentials&#10;&#10;Basic CLI menu for adding and retrieving passwords" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: initial release of terminal-based password manager&#10;&#10;AES encryption using cryptography (Fernet)&#10;&#10;Master password protection with SHA-256 hashing&#10;&#10;Local JSON storage for credentials&#10;&#10;Basic CLI menu for adding and retrieving passwords" />
   </component>
 </project>
